@@ -11,6 +11,7 @@ const projects = [
     points: [
       "Built a Claude Code style autonomous agent using RAG, tool calling, memory, Docker sandboxes, and MCP to resolve GitHub issues, test fixes, and open PRs.",
     ],
+    live: "https://autocode-ai-grey.vercel.app/",
     code: "https://github.com/ashree2118/ai",
   },
   {
